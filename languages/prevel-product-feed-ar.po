@@ -1,0 +1,752 @@
+# Copyright (C) 2026 Prevel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Prevel\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"Last-Translator: Prevel\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-13 00:00+0300\n"
+"POT-Creation-Date: 2026-12-13T15:53:12+00:00\n"
+"Project-Id-Version: Prevel Product Feed for WooCommerce 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-product-feed/\n"
+"X-Domain: prevel-product-feed\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: prevel-product-feed.php:3
+msgid "Prevel Product Feed for WooCommerce"
+msgstr "Prevel Product Feed for WooCommerce"
+
+#. Plugin URI of the plugin
+#: prevel-product-feed.php:4
+msgid "https://getprevel.com/plugins/prevel-product-feed/"
+msgstr "https://getprevel.com/plugins/prevel-product-feed/"
+
+#. Description of the plugin
+#: prevel-product-feed.php:5
+msgid "Reliable product feeds for Google Merchant Center, Meta, TikTok, Pinterest and Microsoft (Bing). Built in small batches so large catalogs never take the store down."
+msgstr "خلاصات منتجات موثوقة لـ Google Merchant Center وMeta وTikTok وPinterest وMicrosoft (Bing). تُنشأ على دفعات صغيرة حتى لا يُسقط الكتالوج الكبير المتجر أبدًا."
+
+#. Author of the plugin
+#: prevel-product-feed.php:12
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-product-feed.php:13
+msgid "https://getprevel.com/"
+msgstr "https://getprevel.com/"
+
+#: includes/class-prpf-admin.php:73
+msgid "This page has expired. Reload and try again."
+msgstr "انتهت صلاحية هذه الصفحة. أعد تحميلها وحاول مرة أخرى."
+
+#: includes/class-prpf-admin.php:74
+msgid "Back to Product Feed"
+msgstr "العودة إلى خلاصة المنتجات"
+
+#: includes/class-prpf-admin.php:75
+msgid "This page has expired"
+msgstr "انتهت صلاحية هذه الصفحة"
+
+#: includes/class-prpf-admin.php:87
+#: includes/class-prpf-admin.php:228
+msgid "Prevel Product Feed"
+msgstr "Prevel Product Feed"
+
+#: includes/class-prpf-admin.php:88
+msgid "Product Feed"
+msgstr "خلاصة المنتجات"
+
+#: includes/class-prpf-admin.php:128
+#: includes/class-prpf-admin.php:206
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-prpf-admin.php:161
+#: includes/class-prpf-admin.php:218
+msgid "You are not allowed to do this."
+msgstr "غير مسموح لك بالقيام بهذا الإجراء."
+
+#: includes/class-prpf-admin.php:205
+#: includes/class-prpf-admin.php:662
+msgid "Feed"
+msgstr "الخلاصة"
+
+#: includes/class-prpf-admin.php:207
+msgid "Status"
+msgstr "الحالة"
+
+#: includes/class-prpf-admin.php:230
+msgid "Help"
+msgstr "المساعدة"
+
+#: includes/class-prpf-admin.php:231
+msgid "Documentation"
+msgstr "التوثيق"
+
+#: includes/class-prpf-admin.php:232
+msgid "Support"
+msgstr "الدعم"
+
+#: includes/class-prpf-admin.php:235
+msgid "Sections"
+msgstr "الأقسام"
+
+#: includes/class-prpf-admin.php:248
+msgid "Part of the plugin was switched off after an error. Your store kept working. Details are in WooCommerce > Status > Logs (source: prevel-product-feed)."
+msgstr "تم إيقاف جزء من الإضافة بعد حدوث خطأ. واصل متجرك العمل. التفاصيل متوفرة في WooCommerce > الحالة > السجلات (المصدر: prevel-product-feed)."
+
+#: includes/class-prpf-admin.php:252
+msgid "Mark as read"
+msgstr "وضع علامة كمقروء"
+
+#: includes/class-prpf-admin.php:287
+msgid "Generate now"
+msgstr "إنشاء الآن"
+
+#: includes/class-prpf-admin.php:302
+msgid "Left out: no image"
+msgstr "مستبعد: لا توجد صورة"
+
+#: includes/class-prpf-admin.php:302
+msgid "Google requires an image. Add a product image."
+msgstr "تتطلب Google صورة. أضف صورة للمنتج."
+
+#: includes/class-prpf-admin.php:303
+msgid "Left out: no price"
+msgstr "مستبعد: لا يوجد سعر"
+
+#: includes/class-prpf-admin.php:303
+msgid "Set a regular price above zero."
+msgstr "حدد سعرًا عاديًا أكبر من صفر."
+
+#: includes/class-prpf-admin.php:304
+msgid "Left out: hidden in the shop"
+msgstr "مستبعد: مخفي في المتجر"
+
+#: includes/class-prpf-admin.php:304
+msgid "Catalog visibility is \"Hidden\". Change it if the product should be advertised."
+msgstr "ظهور الكتالوج مضبوط على «مخفي». غيّره إذا كان يجب الإعلان عن المنتج."
+
+#: includes/class-prpf-admin.php:305
+msgid "Left out: password protected"
+msgstr "مستبعد: محمي بكلمة مرور"
+
+#: includes/class-prpf-admin.php:305
+msgid "Google cannot open password protected pages."
+msgstr "لا تستطيع Google فتح الصفحات المحمية بكلمة مرور."
+
+#: includes/class-prpf-admin.php:306
+msgid "Left out: excluded category"
+msgstr "مستبعد: تصنيف مستثنى"
+
+#: includes/class-prpf-admin.php:306
+msgid "You excluded this category in Settings."
+msgstr "لقد استثنيت هذا التصنيف في الإعدادات."
+
+#: includes/class-prpf-admin.php:307
+msgid "Left out: out of stock"
+msgstr "مستبعد: غير متوفر في المخزون"
+
+#: includes/class-prpf-admin.php:307
+msgid "You chose to leave out out-of-stock products in Settings."
+msgstr "اخترت في الإعدادات استبعاد المنتجات غير المتوفرة في المخزون."
+
+#: includes/class-prpf-admin.php:308
+msgid "Left out: no enabled variations"
+msgstr "مستبعد: لا توجد أشكال مفعّلة"
+
+#: includes/class-prpf-admin.php:308
+msgid "Enable at least one variation of the variable product."
+msgstr "فعّل شكلًا واحدًا على الأقل من المنتج المتغير."
+
+#: includes/class-prpf-admin.php:309
+msgid "In feed, no GTIN"
+msgstr "في الخلاصة، بدون GTIN"
+
+#: includes/class-prpf-admin.php:309
+msgid "Products with a GTIN (barcode) usually get more impressions. Fill \"GTIN, UPC, EAN or ISBN\" on the product Inventory tab."
+msgstr "تحصل المنتجات التي لها GTIN (رمز شريطي) عادةً على مرات ظهور أكثر. املأ حقل «GTIN أو UPC أو EAN أو ISBN» في علامة تبويب المخزون الخاصة بالمنتج."
+
+#: includes/class-prpf-admin.php:310
+msgid "In feed, no brand"
+msgstr "في الخلاصة، بدون علامة تجارية"
+
+#: includes/class-prpf-admin.php:310
+msgid "Use WooCommerce Brands, a brand attribute, or set a store-wide brand in Settings."
+msgstr "استخدم العلامات التجارية في WooCommerce أو سمة للعلامة التجارية، أو حدد علامة تجارية للمتجر بأكمله في الإعدادات."
+
+#: includes/class-prpf-admin.php:311
+msgid "In feed, title used as description"
+msgstr "في الخلاصة، العنوان مستخدم كوصف"
+
+#: includes/class-prpf-admin.php:311
+msgid "The product has no description. Write one: it helps matching."
+msgstr "لا يحتوي المنتج على وصف. اكتب وصفًا، فهو يساعد في المطابقة."
+
+#: includes/class-prpf-admin.php:312
+msgid "Meta feed, no brand or GTIN"
+msgstr "خلاصة Meta، بدون علامة تجارية أو GTIN"
+
+#: includes/class-prpf-admin.php:312
+msgid "Meta rejects items that have neither. Add a brand or a GTIN."
+msgstr "ترفض Meta العناصر التي لا تحتوي على أي منهما. أضف علامة تجارية أو GTIN."
+
+#: includes/class-prpf-admin.php:313
+msgid "In feed, backorder"
+msgstr "في الخلاصة، طلب مسبق"
+
+#: includes/class-prpf-admin.php:313
+msgid "Google recommends an availability date for backorders. Pinterest and Microsoft show backorders as preorder."
+msgstr "توصي Google بتحديد تاريخ توفر للطلبات المؤجلة. تعرض Pinterest وMicrosoft هذه المنتجات كطلب مسبق."
+
+#: includes/class-prpf-admin.php:314
+msgid "TikTok feed, no brand"
+msgstr "خلاصة TikTok، بدون علامة تجارية"
+
+#: includes/class-prpf-admin.php:314
+msgid "TikTok requires a brand. Use WooCommerce Brands, a brand attribute, or set a store-wide brand in Settings."
+msgstr "تتطلب TikTok علامة تجارية. استخدم العلامات التجارية في WooCommerce أو سمة للعلامة التجارية، أو حدد علامة تجارية للمتجر بأكمله في الإعدادات."
+
+#: includes/class-prpf-admin.php:315
+msgid "TikTok feed, image not JPG or PNG"
+msgstr "خلاصة TikTok، الصورة ليست JPG أو PNG"
+
+#: includes/class-prpf-admin.php:315
+msgid "TikTok reads JPG and PNG images only. Use a JPG or PNG main image for these products."
+msgstr "تقرأ TikTok صور JPG وPNG فقط. استخدم صورة رئيسية بصيغة JPG أو PNG لهذه المنتجات."
+
+#: includes/class-prpf-admin.php:332
+msgid "The feed is already being updated. This page shows its progress."
+msgstr "يجري تحديث الخلاصة بالفعل. تعرض هذه الصفحة مدى التقدم."
+
+#. translators: 1: items written, 2: products read.
+#: includes/class-prpf-admin.php:340
+#, php-format
+msgid "Updating in the background: %1$s items from %2$s products so far. Shopping channels keep reading the previous feed until this run finishes."
+msgstr "يجري التحديث في الخلفية: %1$s عنصر من %2$s منتج حتى الآن. تواصل قنوات التسوق قراءة الخلاصة السابقة حتى ينتهي هذا التشغيل."
+
+#. translators: %s: reason.
+#: includes/class-prpf-admin.php:353
+#, php-format
+msgid "The last update failed: %s Shopping channels keep reading the last good feed."
+msgstr "فشل التحديث الأخير: %s تواصل قنوات التسوق قراءة آخر خلاصة سليمة."
+
+#: includes/class-prpf-admin.php:361
+msgid "The feed is up to date."
+msgstr "الخلاصة محدّثة."
+
+#: includes/class-prpf-admin.php:368
+#: includes/class-prpf-admin.php:450
+msgid "Your feeds"
+msgstr "خلاصاتك"
+
+#: includes/class-prpf-admin.php:370
+msgid "No feed yet"
+msgstr "لا توجد خلاصة بعد"
+
+#: includes/class-prpf-admin.php:371
+msgid "Create the feed once. After that it updates itself on the schedule you choose in Settings."
+msgstr "أنشئ الخلاصة مرة واحدة. بعد ذلك تتحدث تلقائيًا وفق الجدول الذي تختاره في الإعدادات."
+
+#. translators: %s: time span.
+#: includes/class-prpf-admin.php:384
+#, php-format
+msgid "in %s"
+msgstr "خلال %s"
+
+#: includes/class-prpf-admin.php:385
+msgid "Not scheduled"
+msgstr "غير مجدول"
+
+#: includes/class-prpf-admin.php:388
+msgid "Items in feed"
+msgstr "العناصر في الخلاصة"
+
+#. translators: %s: number of products.
+#: includes/class-prpf-admin.php:388
+#, php-format
+msgid "from %s products"
+msgstr "من %s منتج"
+
+#: includes/class-prpf-admin.php:389
+msgid "Left out"
+msgstr "المستبعد"
+
+#: includes/class-prpf-admin.php:389
+msgid "see the list below"
+msgstr "راجع القائمة أدناه"
+
+#: includes/class-prpf-admin.php:390
+msgid "Last update"
+msgstr "آخر تحديث"
+
+#. translators: %s: time span.
+#: includes/class-prpf-admin.php:390
+#, php-format
+msgid "%s ago"
+msgstr "منذ %s"
+
+#. translators: %s: seconds.
+#: includes/class-prpf-admin.php:390
+#, php-format
+msgid "took %s s"
+msgstr "استغرق %s ث"
+
+#: includes/class-prpf-admin.php:391
+msgid "Next update"
+msgstr "التحديث التالي"
+
+#: includes/class-prpf-admin.php:395
+msgid "Last update failed"
+msgstr "فشل آخر تحديث"
+
+#: includes/class-prpf-admin.php:396
+msgid "Updating"
+msgstr "يجري التحديث"
+
+#: includes/class-prpf-admin.php:396
+msgid "Up to date"
+msgstr "محدّثة"
+
+#: includes/class-prpf-admin.php:400
+#: includes/class-prpf-admin.php:546
+msgid "Google Merchant Center"
+msgstr "Google Merchant Center"
+
+#: includes/class-prpf-admin.php:401
+msgid "In Merchant Center add a product source, choose \"Add products from a file\", paste this URL and set a daily fetch."
+msgstr "في Merchant Center أضف مصدر منتجات، واختر «إضافة منتجات من ملف»، والصق عنوان URL هذا، واضبط جلبًا يوميًا."
+
+#: includes/class-prpf-admin.php:404
+msgid "Meta catalog (Facebook and Instagram)"
+msgstr "كتالوج Meta (Facebook وInstagram)"
+
+#: includes/class-prpf-admin.php:405
+msgid "In Commerce Manager open your catalog, choose Data sources > Data feed > Scheduled feed, paste this URL and set a daily update."
+msgstr "في Commerce Manager افتح الكتالوج الخاص بك، واختر مصادر البيانات > خلاصة البيانات > خلاصة مجدولة، والصق عنوان URL هذا، واضبط تحديثًا يوميًا."
+
+#: includes/class-prpf-admin.php:408
+#: includes/class-prpf-admin.php:556
+msgid "TikTok catalog"
+msgstr "كتالوج TikTok"
+
+#: includes/class-prpf-admin.php:409
+msgid "In TikTok Ads Manager open Catalogs, add products to your catalog with a data feed, paste this URL and set a daily update."
+msgstr "في TikTok Ads Manager افتح الكتالوجات، وأضف المنتجات إلى الكتالوج بخلاصة بيانات، والصق عنوان URL هذا، واضبط تحديثًا يوميًا."
+
+#: includes/class-prpf-admin.php:412
+#: includes/class-prpf-admin.php:561
+msgid "Pinterest catalog"
+msgstr "كتالوج Pinterest"
+
+#: includes/class-prpf-admin.php:413
+msgid "In Pinterest Business Hub open Catalogs, add a data source, paste this URL and keep the daily update."
+msgstr "في Pinterest Business Hub افتح الكتالوجات، وأضف مصدر بيانات، والصق عنوان URL هذا، وأبقِ التحديث اليومي."
+
+#: includes/class-prpf-admin.php:416
+#: includes/class-prpf-admin.php:566
+msgid "Microsoft Merchant Center (Bing)"
+msgstr "Microsoft Merchant Center (Bing)"
+
+#: includes/class-prpf-admin.php:417
+msgid "In Microsoft Merchant Center open your store, create a feed with a scheduled download, paste this URL and set a daily download."
+msgstr "في Microsoft Merchant Center افتح متجرك، وأنشئ خلاصة بتنزيل مجدول، والصق عنوان URL هذا، واضبط تنزيلًا يوميًا."
+
+#: includes/class-prpf-admin.php:434
+msgid "Copy URL"
+msgstr "نسخ عنوان URL"
+
+#: includes/class-prpf-admin.php:438
+#: includes/class-prpf-admin.php:773
+msgid "Copied"
+msgstr "تم النسخ"
+
+#: includes/class-prpf-admin.php:451
+msgid "The addresses stay the same on every update."
+msgstr "تبقى العناوين كما هي في كل تحديث."
+
+#: includes/class-prpf-admin.php:477
+msgid "Feed health"
+msgstr "سلامة الخلاصة"
+
+#: includes/class-prpf-admin.php:478
+msgid "What was left out of the last feed and what could perform better."
+msgstr "ما الذي استُبعد من آخر خلاصة وما الذي يمكن أن يحقق أداءً أفضل."
+
+#: includes/class-prpf-admin.php:479
+msgid "No issues"
+msgstr "لا توجد مشكلات"
+
+#: includes/class-prpf-admin.php:481
+msgid "Every published product is in the feed with brand and GTIN."
+msgstr "كل منتج منشور موجود في الخلاصة مع العلامة التجارية وGTIN."
+
+#: includes/class-prpf-admin.php:484
+msgid "Issue"
+msgstr "المشكلة"
+
+#: includes/class-prpf-admin.php:485
+msgid "Items"
+msgstr "العناصر"
+
+#: includes/class-prpf-admin.php:486
+msgid "What to do"
+msgstr "ما يجب فعله"
+
+#: includes/class-prpf-admin.php:520
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: includes/class-prpf-admin.php:537
+msgid "Settings saved."
+msgstr "تم حفظ الإعدادات."
+
+#: includes/class-prpf-admin.php:547
+msgid "Build the Google feed"
+msgstr "إنشاء خلاصة Google"
+
+#: includes/class-prpf-admin.php:551
+msgid "Meta catalog"
+msgstr "كتالوج Meta"
+
+#: includes/class-prpf-admin.php:552
+msgid "Build the Meta feed (Facebook and Instagram)"
+msgstr "إنشاء خلاصة Meta (Facebook وInstagram)"
+
+#: includes/class-prpf-admin.php:557
+msgid "Build the TikTok feed"
+msgstr "إنشاء خلاصة TikTok"
+
+#: includes/class-prpf-admin.php:562
+msgid "Build the Pinterest feed"
+msgstr "إنشاء خلاصة Pinterest"
+
+#: includes/class-prpf-admin.php:567
+msgid "Build the Microsoft feed (Bing)"
+msgstr "إنشاء خلاصة Microsoft (Bing)"
+
+#: includes/class-prpf-admin.php:568
+msgid "All feeds are built in the same pass, so each extra feed costs almost nothing."
+msgstr "تُنشأ كل الخلاصات في المرور نفسه، لذا فإن كل خلاصة إضافية لا تكلف شيئًا تقريبًا."
+
+#: includes/class-prpf-admin.php:571
+msgid "Automatic updates"
+msgstr "التحديثات التلقائية"
+
+#: includes/class-prpf-admin.php:572
+msgid "Keep the feed updated"
+msgstr "إبقاء الخلاصة محدّثة"
+
+#: includes/class-prpf-admin.php:573
+msgid "Switch off to stop updates. The last feed stays online."
+msgstr "أوقف التشغيل لإيقاف التحديثات. تبقى آخر خلاصة متاحة على الإنترنت."
+
+#: includes/class-prpf-admin.php:576
+msgid "Update every"
+msgstr "التحديث كل"
+
+#: includes/class-prpf-admin.php:580
+msgid "Hour"
+msgstr "ساعة"
+
+#: includes/class-prpf-admin.php:581
+msgid "12 hours"
+msgstr "12 ساعة"
+
+#: includes/class-prpf-admin.php:582
+msgid "Day"
+msgstr "يوم"
+
+#: includes/class-prpf-admin.php:587
+msgid "Merchant Center fetches the file on its own schedule; daily is enough for most stores."
+msgstr "يجلب Merchant Center الملف وفق جدوله الخاص؛ التحديث اليومي كافٍ لمعظم المتاجر."
+
+#: includes/class-prpf-admin.php:591
+msgid "Out-of-stock products"
+msgstr "المنتجات غير المتوفرة في المخزون"
+
+#: includes/class-prpf-admin.php:592
+msgid "Leave them out of the feed"
+msgstr "استبعادها من الخلاصة"
+
+#: includes/class-prpf-admin.php:593
+msgid "Off: they stay in the feed marked \"out of stock\", which Google accepts."
+msgstr "عند الإيقاف: تبقى في الخلاصة بحالة «غير متوفر في المخزون»، وهو ما تقبله Google."
+
+#: includes/class-prpf-admin.php:596
+msgid "Excluded categories"
+msgstr "التصنيفات المستثناة"
+
+#: includes/class-prpf-admin.php:597
+msgid "No product categories yet."
+msgstr "لا توجد تصنيفات منتجات بعد."
+
+#: includes/class-prpf-admin.php:598
+msgid "Products in these categories are left out. Hold Ctrl or Cmd to choose more than one."
+msgstr "يتم استبعاد المنتجات الموجودة في هذه التصنيفات. اضغط باستمرار على Ctrl أو Cmd لاختيار أكثر من تصنيف."
+
+#: includes/class-prpf-admin.php:603
+msgid "Condition"
+msgstr "حالة المنتج"
+
+#: includes/class-prpf-admin.php:607
+msgid "New"
+msgstr "جديد"
+
+#: includes/class-prpf-admin.php:608
+msgid "Refurbished"
+msgstr "مجدَّد"
+
+#: includes/class-prpf-admin.php:609
+msgid "Used"
+msgstr "مستعمل"
+
+#: includes/class-prpf-admin.php:618
+msgid "Brand attribute"
+msgstr "سمة العلامة التجارية"
+
+#: includes/class-prpf-admin.php:619
+msgid "None"
+msgstr "لا شيء"
+
+#: includes/class-prpf-admin.php:620
+msgid "Used when the product has no WooCommerce Brands term."
+msgstr "تُستخدم عندما لا يكون للمنتج علامة تجارية في WooCommerce."
+
+#: includes/class-prpf-admin.php:624
+msgid "Store-wide brand"
+msgstr "علامة تجارية للمتجر بأكمله"
+
+#: includes/class-prpf-admin.php:626
+msgid "Last fallback, for stores that sell their own brand."
+msgstr "الخيار الاحتياطي الأخير، للمتاجر التي تبيع علامتها التجارية الخاصة."
+
+#: includes/class-prpf-admin.php:630
+msgid "Colour attribute"
+msgstr "سمة اللون"
+
+#: includes/class-prpf-admin.php:632
+msgid "Automatic looks for attributes named color, colour or renk."
+msgstr "يبحث الخيار «تلقائي» عن السمات المسماة color أو colour أو renk."
+
+#: includes/class-prpf-admin.php:636
+msgid "Size attribute"
+msgstr "سمة المقاس"
+
+#: includes/class-prpf-admin.php:638
+msgid "Automatic looks for attributes named size, beden or boyut."
+msgstr "يبحث الخيار «تلقائي» عن السمات المسماة size أو beden أو boyut."
+
+#: includes/class-prpf-admin.php:643
+msgid "Email on failure"
+msgstr "البريد الإلكتروني عند الفشل"
+
+#: includes/class-prpf-admin.php:644
+msgid "Email the site administrator when an update fails"
+msgstr "مراسلة مدير الموقع عبر البريد الإلكتروني عند فشل التحديث"
+
+#: includes/class-prpf-admin.php:645
+msgid "One email per problem, not one per attempt."
+msgstr "رسالة بريد إلكتروني واحدة لكل مشكلة، وليس لكل محاولة."
+
+#: includes/class-prpf-admin.php:648
+msgid "Uninstall"
+msgstr "إلغاء التثبيت"
+
+#: includes/class-prpf-admin.php:649
+msgid "Delete settings and feed files when the plugin is deleted"
+msgstr "حذف الإعدادات وملفات الخلاصة عند حذف الإضافة"
+
+#: includes/class-prpf-admin.php:650
+msgid "Off by default. Deactivating never deletes anything."
+msgstr "معطّل افتراضيًا. التعطيل لا يحذف أي شيء أبدًا."
+
+#: includes/class-prpf-admin.php:655
+msgid "Save changes"
+msgstr "حفظ التغييرات"
+
+#: includes/class-prpf-admin.php:662
+msgid "What goes into the feed and how often it is rebuilt."
+msgstr "ما الذي يدخل في الخلاصة وكم مرة يُعاد إنشاؤها."
+
+#: includes/class-prpf-admin.php:663
+msgid "Product data"
+msgstr "بيانات المنتج"
+
+#: includes/class-prpf-admin.php:663
+msgid "Fields shopping channels use to match and show your products."
+msgstr "الحقول التي تستخدمها قنوات التسوق لمطابقة منتجاتك وعرضها."
+
+#: includes/class-prpf-admin.php:664
+msgid "Notifications and data"
+msgstr "الإشعارات والبيانات"
+
+#: includes/class-prpf-admin.php:692
+msgid "OK"
+msgstr "سليم"
+
+#: includes/class-prpf-admin.php:701
+msgid "Too old"
+msgstr "قديم جدًا"
+
+#: includes/class-prpf-admin.php:714
+msgid "Feed folder"
+msgstr "مجلد الخلاصة"
+
+#: includes/class-prpf-admin.php:715
+msgid "writable"
+msgstr "قابل للكتابة"
+
+#: includes/class-prpf-admin.php:715
+msgid "not writable"
+msgstr "غير قابل للكتابة"
+
+#: includes/class-prpf-admin.php:716
+msgid "Fix folder permissions in wp-content/uploads"
+msgstr "أصلح صلاحيات المجلد في wp-content/uploads"
+
+#: includes/class-prpf-admin.php:719
+msgid "Background jobs"
+msgstr "المهام في الخلفية"
+
+#: includes/class-prpf-admin.php:720
+msgid "missing"
+msgstr "مفقود"
+
+#: includes/class-prpf-admin.php:721
+msgid "Update WooCommerce"
+msgstr "حدّث WooCommerce"
+
+#: includes/class-prpf-admin.php:725
+msgid "enabled"
+msgstr "مفعّل"
+
+#: includes/class-prpf-admin.php:725
+msgid "disabled"
+msgstr "معطّل"
+
+#: includes/class-prpf-admin.php:726
+msgid "OK if a server cron calls wp-cron.php"
+msgstr "سليم إذا كانت مهمة cron على الخادم تستدعي wp-cron.php"
+
+#: includes/class-prpf-admin.php:732
+msgid "All checks passed"
+msgstr "نجحت جميع الفحوصات"
+
+#. translators: %d: number of checks that need attention.
+#: includes/class-prpf-admin.php:736
+#, php-format
+msgid "%d check needs attention"
+msgid_plural "%d checks need attention"
+msgstr[0] "%d فحص يحتاج إلى انتباه"
+msgstr[1] "%d فحص يحتاج إلى انتباه"
+msgstr[2] "%d فحصان يحتاجان إلى انتباه"
+msgstr[3] "%d فحوصات تحتاج إلى انتباه"
+msgstr[4] "%d فحصًا يحتاج إلى انتباه"
+msgstr[5] "%d فحص يحتاج إلى انتباه"
+
+#: includes/class-prpf-admin.php:745
+msgid "Compatibility"
+msgstr "التوافق"
+
+#: includes/class-prpf-admin.php:746
+msgid "What this store runs and whether the feed can be built."
+msgstr "ما الذي يشغّله هذا المتجر وهل يمكن إنشاء الخلاصة."
+
+#: includes/class-prpf-admin.php:750
+msgid "Check"
+msgstr "الفحص"
+
+#: includes/class-prpf-admin.php:751
+msgid "This store"
+msgstr "هذا المتجر"
+
+#: includes/class-prpf-admin.php:752
+msgid "Result"
+msgstr "النتيجة"
+
+#: includes/class-prpf-admin.php:765
+msgid "System report"
+msgstr "تقرير النظام"
+
+#: includes/class-prpf-admin.php:766
+msgid "Paste this into your support request. Nothing is sent automatically."
+msgstr "الصق هذا في طلب الدعم الخاص بك. لا يتم إرسال أي شيء تلقائيًا."
+
+#: includes/class-prpf-admin.php:769
+msgid "Copy report"
+msgstr "نسخ التقرير"
+
+#: includes/class-prpf-requirements.php:56
+msgid "Prevel Product Feed for WooCommerce is paused until these are fixed:"
+msgstr "تم إيقاف Prevel Product Feed for WooCommerce مؤقتًا حتى يتم إصلاح ما يلي:"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: includes/class-prpf-requirements.php:77
+#, php-format
+msgid "PHP %1$s or newer is required. This site runs PHP %2$s."
+msgstr "يلزم PHP %1$s أو أحدث. يعمل هذا الموقع بإصدار PHP %2$s."
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: includes/class-prpf-requirements.php:80
+#, php-format
+msgid "WordPress %1$s or newer is required. This site runs WordPress %2$s."
+msgstr "يلزم ووردبريس %1$s أو أحدث. يعمل هذا الموقع بإصدار ووردبريس %2$s."
+
+#. translators: 1: required WooCommerce version, 2: current WooCommerce version.
+#: includes/class-prpf-requirements.php:83
+#, php-format
+msgid "WooCommerce %1$s or newer is required. This site runs WooCommerce %2$s."
+msgstr "يلزم WooCommerce %1$s أو أحدث. يعمل هذا الموقع بإصدار WooCommerce %2$s."
+
+#: includes/class-prpf-requirements.php:85
+msgid "WooCommerce must be installed and active."
+msgstr "يجب تثبيت WooCommerce وتفعيله."
+
+#: includes/feed/class-prpf-generator.php:233
+#: includes/feed/class-prpf-generator.php:568
+msgid "The feed folder in wp-content/uploads is not writable."
+msgstr "مجلد الخلاصة في wp-content/uploads غير قابل للكتابة."
+
+#: includes/feed/class-prpf-generator.php:242
+#: includes/feed/class-prpf-generator.php:388
+#: includes/feed/class-prpf-generator.php:574
+msgid "Could not write the temporary feed file."
+msgstr "تعذرت كتابة ملف الخلاصة المؤقت."
+
+#: includes/feed/class-prpf-generator.php:469
+#: includes/feed/class-prpf-generator.php:477
+msgid "Could not publish the finished feed file."
+msgstr "تعذر نشر ملف الخلاصة النهائي."
+
+#. translators: %s: site name.
+#: includes/feed/class-prpf-generator.php:523
+#, php-format
+msgid "[%s] Your product feed could not be updated"
+msgstr "[%s] تعذر تحديث خلاصة منتجاتك"
+
+#. translators: 1: error message, 2: admin page URL.
+#: includes/feed/class-prpf-generator.php:526
+#, php-format
+msgid ""
+"The product feed was not updated. Shopping channels keep reading the last good feed.\n"
+"\n"
+"Reason: %1$s\n"
+"\n"
+"Details: %2$s"
+msgstr ""
+"لم يتم تحديث خلاصة المنتجات. تواصل قنوات التسوق قراءة آخر خلاصة سليمة.\n"
+"\n"
+"السبب: %1$s\n"
+"\n"
+"التفاصيل: %2$s"
+
+#: includes/feed/class-prpf-generator.php:561
+msgid "The temporary feed file kept disappearing while the feed was being built."
+msgstr "اختفى ملف الخلاصة المؤقت مرارًا أثناء إنشاء الخلاصة."

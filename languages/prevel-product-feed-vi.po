@@ -1,0 +1,747 @@
+# Copyright (C) 2026 Prevel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Prevel\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Last-Translator: Prevel\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-13 00:00+0300\n"
+"POT-Creation-Date: 2026-12-13T15:53:12+00:00\n"
+"Project-Id-Version: Prevel Product Feed for WooCommerce 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-product-feed/\n"
+"X-Domain: prevel-product-feed\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: prevel-product-feed.php:3
+msgid "Prevel Product Feed for WooCommerce"
+msgstr "Prevel Product Feed for WooCommerce"
+
+#. Plugin URI of the plugin
+#: prevel-product-feed.php:4
+msgid "https://getprevel.com/plugins/prevel-product-feed/"
+msgstr "https://getprevel.com/plugins/prevel-product-feed/"
+
+#. Description of the plugin
+#: prevel-product-feed.php:5
+msgid "Reliable product feeds for Google Merchant Center, Meta, TikTok, Pinterest and Microsoft (Bing). Built in small batches so large catalogs never take the store down."
+msgstr "Nguồn cấp dữ liệu sản phẩm đáng tin cậy cho Google Merchant Center, Meta, TikTok, Pinterest và Microsoft (Bing). Được tạo theo từng lô nhỏ nên ngay cả danh mục lớn cũng không làm sập cửa hàng."
+
+#. Author of the plugin
+#: prevel-product-feed.php:12
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-product-feed.php:13
+msgid "https://getprevel.com/"
+msgstr "https://getprevel.com/"
+
+#: includes/class-prpf-admin.php:73
+msgid "This page has expired. Reload and try again."
+msgstr "Trang này đã hết hạn. Hãy tải lại trang và thử lại."
+
+#: includes/class-prpf-admin.php:74
+msgid "Back to Product Feed"
+msgstr "Quay lại Nguồn cấp dữ liệu sản phẩm"
+
+#: includes/class-prpf-admin.php:75
+msgid "This page has expired"
+msgstr "Trang này đã hết hạn"
+
+#: includes/class-prpf-admin.php:87
+#: includes/class-prpf-admin.php:228
+msgid "Prevel Product Feed"
+msgstr "Prevel Product Feed"
+
+#: includes/class-prpf-admin.php:88
+msgid "Product Feed"
+msgstr "Nguồn cấp dữ liệu sản phẩm"
+
+#: includes/class-prpf-admin.php:128
+#: includes/class-prpf-admin.php:206
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/class-prpf-admin.php:161
+#: includes/class-prpf-admin.php:218
+msgid "You are not allowed to do this."
+msgstr "Bạn không được phép thực hiện thao tác này."
+
+#: includes/class-prpf-admin.php:205
+#: includes/class-prpf-admin.php:662
+msgid "Feed"
+msgstr "Nguồn cấp dữ liệu"
+
+#: includes/class-prpf-admin.php:207
+msgid "Status"
+msgstr "Trạng thái"
+
+#: includes/class-prpf-admin.php:230
+msgid "Help"
+msgstr "Trợ giúp"
+
+#: includes/class-prpf-admin.php:231
+msgid "Documentation"
+msgstr "Tài liệu"
+
+#: includes/class-prpf-admin.php:232
+msgid "Support"
+msgstr "Hỗ trợ"
+
+#: includes/class-prpf-admin.php:235
+msgid "Sections"
+msgstr "Các mục"
+
+#: includes/class-prpf-admin.php:248
+msgid "Part of the plugin was switched off after an error. Your store kept working. Details are in WooCommerce > Status > Logs (source: prevel-product-feed)."
+msgstr "Một phần của plugin đã bị tắt sau khi xảy ra lỗi. Cửa hàng của bạn vẫn hoạt động bình thường. Xem chi tiết tại WooCommerce > Trạng thái > Nhật ký (nguồn: prevel-product-feed)."
+
+#: includes/class-prpf-admin.php:252
+msgid "Mark as read"
+msgstr "Đánh dấu đã đọc"
+
+#: includes/class-prpf-admin.php:287
+msgid "Generate now"
+msgstr "Tạo ngay"
+
+#: includes/class-prpf-admin.php:302
+msgid "Left out: no image"
+msgstr "Bị loại: không có hình ảnh"
+
+#: includes/class-prpf-admin.php:302
+msgid "Google requires an image. Add a product image."
+msgstr "Google yêu cầu phải có hình ảnh. Hãy thêm hình ảnh sản phẩm."
+
+#: includes/class-prpf-admin.php:303
+msgid "Left out: no price"
+msgstr "Bị loại: không có giá"
+
+#: includes/class-prpf-admin.php:303
+msgid "Set a regular price above zero."
+msgstr "Hãy đặt giá thông thường lớn hơn 0."
+
+#: includes/class-prpf-admin.php:304
+msgid "Left out: hidden in the shop"
+msgstr "Bị loại: ẩn trong cửa hàng"
+
+#: includes/class-prpf-admin.php:304
+msgid "Catalog visibility is \"Hidden\". Change it if the product should be advertised."
+msgstr "Chế độ hiển thị trong danh mục đang là “Ẩn”. Hãy thay đổi nếu sản phẩm cần được quảng cáo."
+
+#: includes/class-prpf-admin.php:305
+msgid "Left out: password protected"
+msgstr "Bị loại: được bảo vệ bằng mật khẩu"
+
+#: includes/class-prpf-admin.php:305
+msgid "Google cannot open password protected pages."
+msgstr "Google không thể mở các trang được bảo vệ bằng mật khẩu."
+
+#: includes/class-prpf-admin.php:306
+msgid "Left out: excluded category"
+msgstr "Bị loại: danh mục bị loại trừ"
+
+#: includes/class-prpf-admin.php:306
+msgid "You excluded this category in Settings."
+msgstr "Bạn đã loại trừ danh mục này trong Cài đặt."
+
+#: includes/class-prpf-admin.php:307
+msgid "Left out: out of stock"
+msgstr "Bị loại: hết hàng"
+
+#: includes/class-prpf-admin.php:307
+msgid "You chose to leave out out-of-stock products in Settings."
+msgstr "Bạn đã chọn loại bỏ sản phẩm hết hàng trong Cài đặt."
+
+#: includes/class-prpf-admin.php:308
+msgid "Left out: no enabled variations"
+msgstr "Bị loại: không có biến thể nào được bật"
+
+#: includes/class-prpf-admin.php:308
+msgid "Enable at least one variation of the variable product."
+msgstr "Hãy bật ít nhất một biến thể của sản phẩm có biến thể."
+
+#: includes/class-prpf-admin.php:309
+msgid "In feed, no GTIN"
+msgstr "Có trong nguồn cấp dữ liệu, thiếu GTIN"
+
+#: includes/class-prpf-admin.php:309
+msgid "Products with a GTIN (barcode) usually get more impressions. Fill \"GTIN, UPC, EAN or ISBN\" on the product Inventory tab."
+msgstr "Sản phẩm có GTIN (mã vạch) thường nhận được nhiều lượt hiển thị hơn. Hãy điền “GTIN, UPC, EAN hoặc ISBN” trong thẻ Kiểm kê kho hàng của sản phẩm."
+
+#: includes/class-prpf-admin.php:310
+msgid "In feed, no brand"
+msgstr "Có trong nguồn cấp dữ liệu, thiếu thương hiệu"
+
+#: includes/class-prpf-admin.php:310
+msgid "Use WooCommerce Brands, a brand attribute, or set a store-wide brand in Settings."
+msgstr "Hãy dùng Thương hiệu WooCommerce, một thuộc tính thương hiệu, hoặc đặt thương hiệu chung cho cả cửa hàng trong Cài đặt."
+
+#: includes/class-prpf-admin.php:311
+msgid "In feed, title used as description"
+msgstr "Có trong nguồn cấp dữ liệu, dùng tiêu đề làm mô tả"
+
+#: includes/class-prpf-admin.php:311
+msgid "The product has no description. Write one: it helps matching."
+msgstr "Sản phẩm chưa có mô tả. Hãy viết mô tả, điều này giúp việc so khớp chính xác hơn."
+
+#: includes/class-prpf-admin.php:312
+msgid "Meta feed, no brand or GTIN"
+msgstr "Nguồn cấp dữ liệu Meta, không có thương hiệu lẫn GTIN"
+
+#: includes/class-prpf-admin.php:312
+msgid "Meta rejects items that have neither. Add a brand or a GTIN."
+msgstr "Meta từ chối các mặt hàng không có cả hai. Hãy thêm thương hiệu hoặc GTIN."
+
+#: includes/class-prpf-admin.php:313
+msgid "In feed, backorder"
+msgstr "Có trong nguồn cấp dữ liệu, chờ hàng"
+
+#: includes/class-prpf-admin.php:313
+msgid "Google recommends an availability date for backorders. Pinterest and Microsoft show backorders as preorder."
+msgstr "Google khuyên nên đặt ngày có hàng cho sản phẩm chờ hàng. Pinterest và Microsoft hiển thị sản phẩm chờ hàng dưới dạng đặt trước."
+
+#: includes/class-prpf-admin.php:314
+msgid "TikTok feed, no brand"
+msgstr "Nguồn cấp dữ liệu TikTok, không có thương hiệu"
+
+#: includes/class-prpf-admin.php:314
+msgid "TikTok requires a brand. Use WooCommerce Brands, a brand attribute, or set a store-wide brand in Settings."
+msgstr "TikTok yêu cầu thương hiệu. Hãy dùng Thương hiệu WooCommerce, một thuộc tính thương hiệu, hoặc đặt thương hiệu chung cho cả cửa hàng trong Cài đặt."
+
+#: includes/class-prpf-admin.php:315
+msgid "TikTok feed, image not JPG or PNG"
+msgstr "Nguồn cấp dữ liệu TikTok, hình ảnh không phải JPG hoặc PNG"
+
+#: includes/class-prpf-admin.php:315
+msgid "TikTok reads JPG and PNG images only. Use a JPG or PNG main image for these products."
+msgstr "TikTok chỉ đọc hình ảnh JPG và PNG. Hãy dùng ảnh chính JPG hoặc PNG cho các sản phẩm này."
+
+#: includes/class-prpf-admin.php:332
+msgid "The feed is already being updated. This page shows its progress."
+msgstr "Nguồn cấp dữ liệu đang được cập nhật. Trang này hiển thị tiến độ."
+
+#. translators: 1: items written, 2: products read.
+#: includes/class-prpf-admin.php:340
+#, php-format
+msgid "Updating in the background: %1$s items from %2$s products so far. Shopping channels keep reading the previous feed until this run finishes."
+msgstr "Đang cập nhật trong nền: đến nay đã ghi %1$s mặt hàng từ %2$s sản phẩm. Các kênh mua sắm vẫn đọc nguồn cấp dữ liệu trước đó cho đến khi lần chạy này hoàn tất."
+
+#. translators: %s: reason.
+#: includes/class-prpf-admin.php:353
+#, php-format
+msgid "The last update failed: %s Shopping channels keep reading the last good feed."
+msgstr "Lần cập nhật gần nhất không thành công: %s Các kênh mua sắm vẫn đọc nguồn cấp dữ liệu hợp lệ gần nhất."
+
+#: includes/class-prpf-admin.php:361
+msgid "The feed is up to date."
+msgstr "Nguồn cấp dữ liệu đã được cập nhật mới nhất."
+
+#: includes/class-prpf-admin.php:368
+#: includes/class-prpf-admin.php:450
+msgid "Your feeds"
+msgstr "Nguồn cấp dữ liệu của bạn"
+
+#: includes/class-prpf-admin.php:370
+msgid "No feed yet"
+msgstr "Chưa có nguồn cấp dữ liệu"
+
+#: includes/class-prpf-admin.php:371
+msgid "Create the feed once. After that it updates itself on the schedule you choose in Settings."
+msgstr "Hãy tạo nguồn cấp dữ liệu một lần. Sau đó, nó sẽ tự cập nhật theo lịch bạn chọn trong Cài đặt."
+
+#. translators: %s: time span.
+#: includes/class-prpf-admin.php:384
+#, php-format
+msgid "in %s"
+msgstr "sau %s"
+
+#: includes/class-prpf-admin.php:385
+msgid "Not scheduled"
+msgstr "Chưa lên lịch"
+
+#: includes/class-prpf-admin.php:388
+msgid "Items in feed"
+msgstr "Mặt hàng trong nguồn cấp dữ liệu"
+
+#. translators: %s: number of products.
+#: includes/class-prpf-admin.php:388
+#, php-format
+msgid "from %s products"
+msgstr "từ %s sản phẩm"
+
+#: includes/class-prpf-admin.php:389
+msgid "Left out"
+msgstr "Bị loại"
+
+#: includes/class-prpf-admin.php:389
+msgid "see the list below"
+msgstr "xem danh sách bên dưới"
+
+#: includes/class-prpf-admin.php:390
+msgid "Last update"
+msgstr "Lần cập nhật gần nhất"
+
+#. translators: %s: time span.
+#: includes/class-prpf-admin.php:390
+#, php-format
+msgid "%s ago"
+msgstr "%s trước"
+
+#. translators: %s: seconds.
+#: includes/class-prpf-admin.php:390
+#, php-format
+msgid "took %s s"
+msgstr "mất %s giây"
+
+#: includes/class-prpf-admin.php:391
+msgid "Next update"
+msgstr "Lần cập nhật tiếp theo"
+
+#: includes/class-prpf-admin.php:395
+msgid "Last update failed"
+msgstr "Lần cập nhật gần nhất không thành công"
+
+#: includes/class-prpf-admin.php:396
+msgid "Updating"
+msgstr "Đang cập nhật"
+
+#: includes/class-prpf-admin.php:396
+msgid "Up to date"
+msgstr "Đã cập nhật"
+
+#: includes/class-prpf-admin.php:400
+#: includes/class-prpf-admin.php:546
+msgid "Google Merchant Center"
+msgstr "Google Merchant Center"
+
+#: includes/class-prpf-admin.php:401
+msgid "In Merchant Center add a product source, choose \"Add products from a file\", paste this URL and set a daily fetch."
+msgstr "Trong Merchant Center, hãy thêm một nguồn sản phẩm, chọn “Thêm sản phẩm từ tệp”, dán URL này và đặt lịch tìm nạp hằng ngày."
+
+#: includes/class-prpf-admin.php:404
+msgid "Meta catalog (Facebook and Instagram)"
+msgstr "Danh mục Meta (Facebook và Instagram)"
+
+#: includes/class-prpf-admin.php:405
+msgid "In Commerce Manager open your catalog, choose Data sources > Data feed > Scheduled feed, paste this URL and set a daily update."
+msgstr "Trong Trình quản lý bán hàng, hãy mở danh mục của bạn, chọn Nguồn dữ liệu > Nguồn cấp dữ liệu > Nguồn cấp dữ liệu theo lịch, dán URL này và đặt lịch cập nhật hằng ngày."
+
+#: includes/class-prpf-admin.php:408
+#: includes/class-prpf-admin.php:556
+msgid "TikTok catalog"
+msgstr "Danh mục TikTok"
+
+#: includes/class-prpf-admin.php:409
+msgid "In TikTok Ads Manager open Catalogs, add products to your catalog with a data feed, paste this URL and set a daily update."
+msgstr "Trong TikTok Ads Manager, hãy mở Danh mục, thêm sản phẩm vào danh mục bằng nguồn cấp dữ liệu, dán URL này và đặt lịch cập nhật hằng ngày."
+
+#: includes/class-prpf-admin.php:412
+#: includes/class-prpf-admin.php:561
+msgid "Pinterest catalog"
+msgstr "Danh mục Pinterest"
+
+#: includes/class-prpf-admin.php:413
+msgid "In Pinterest Business Hub open Catalogs, add a data source, paste this URL and keep the daily update."
+msgstr "Trong Pinterest Business Hub, hãy mở Danh mục, thêm nguồn dữ liệu, dán URL này và giữ lịch cập nhật hằng ngày."
+
+#: includes/class-prpf-admin.php:416
+#: includes/class-prpf-admin.php:566
+msgid "Microsoft Merchant Center (Bing)"
+msgstr "Microsoft Merchant Center (Bing)"
+
+#: includes/class-prpf-admin.php:417
+msgid "In Microsoft Merchant Center open your store, create a feed with a scheduled download, paste this URL and set a daily download."
+msgstr "Trong Microsoft Merchant Center, hãy mở cửa hàng của bạn, tạo nguồn cấp dữ liệu với lượt tải xuống theo lịch, dán URL này và đặt lịch tải xuống hằng ngày."
+
+#: includes/class-prpf-admin.php:434
+msgid "Copy URL"
+msgstr "Sao chép URL"
+
+#: includes/class-prpf-admin.php:438
+#: includes/class-prpf-admin.php:773
+msgid "Copied"
+msgstr "Đã sao chép"
+
+#: includes/class-prpf-admin.php:451
+msgid "The addresses stay the same on every update."
+msgstr "Các địa chỉ không thay đổi sau mỗi lần cập nhật."
+
+#: includes/class-prpf-admin.php:477
+msgid "Feed health"
+msgstr "Tình trạng nguồn cấp dữ liệu"
+
+#: includes/class-prpf-admin.php:478
+msgid "What was left out of the last feed and what could perform better."
+msgstr "Những gì đã bị loại khỏi nguồn cấp dữ liệu gần nhất và những gì có thể hoạt động hiệu quả hơn."
+
+#: includes/class-prpf-admin.php:479
+msgid "No issues"
+msgstr "Không có vấn đề"
+
+#: includes/class-prpf-admin.php:481
+msgid "Every published product is in the feed with brand and GTIN."
+msgstr "Mọi sản phẩm đã đăng đều có trong nguồn cấp dữ liệu kèm thương hiệu và GTIN."
+
+#: includes/class-prpf-admin.php:484
+msgid "Issue"
+msgstr "Vấn đề"
+
+#: includes/class-prpf-admin.php:485
+msgid "Items"
+msgstr "Mặt hàng"
+
+#: includes/class-prpf-admin.php:486
+msgid "What to do"
+msgstr "Cách xử lý"
+
+#: includes/class-prpf-admin.php:520
+msgid "Automatic"
+msgstr "Tự động"
+
+#: includes/class-prpf-admin.php:537
+msgid "Settings saved."
+msgstr "Đã lưu cài đặt."
+
+#: includes/class-prpf-admin.php:547
+msgid "Build the Google feed"
+msgstr "Tạo nguồn cấp dữ liệu Google"
+
+#: includes/class-prpf-admin.php:551
+msgid "Meta catalog"
+msgstr "Danh mục Meta"
+
+#: includes/class-prpf-admin.php:552
+msgid "Build the Meta feed (Facebook and Instagram)"
+msgstr "Tạo nguồn cấp dữ liệu Meta (Facebook và Instagram)"
+
+#: includes/class-prpf-admin.php:557
+msgid "Build the TikTok feed"
+msgstr "Tạo nguồn cấp dữ liệu TikTok"
+
+#: includes/class-prpf-admin.php:562
+msgid "Build the Pinterest feed"
+msgstr "Tạo nguồn cấp dữ liệu Pinterest"
+
+#: includes/class-prpf-admin.php:567
+msgid "Build the Microsoft feed (Bing)"
+msgstr "Tạo nguồn cấp dữ liệu Microsoft (Bing)"
+
+#: includes/class-prpf-admin.php:568
+msgid "All feeds are built in the same pass, so each extra feed costs almost nothing."
+msgstr "Tất cả nguồn cấp dữ liệu được tạo trong cùng một lượt, nên mỗi nguồn cấp dữ liệu thêm gần như không tốn thêm tài nguyên."
+
+#: includes/class-prpf-admin.php:571
+msgid "Automatic updates"
+msgstr "Cập nhật tự động"
+
+#: includes/class-prpf-admin.php:572
+msgid "Keep the feed updated"
+msgstr "Giữ nguồn cấp dữ liệu luôn được cập nhật"
+
+#: includes/class-prpf-admin.php:573
+msgid "Switch off to stop updates. The last feed stays online."
+msgstr "Tắt để dừng cập nhật. Nguồn cấp dữ liệu gần nhất vẫn trực tuyến."
+
+#: includes/class-prpf-admin.php:576
+msgid "Update every"
+msgstr "Cập nhật mỗi"
+
+#: includes/class-prpf-admin.php:580
+msgid "Hour"
+msgstr "Giờ"
+
+#: includes/class-prpf-admin.php:581
+msgid "12 hours"
+msgstr "12 giờ"
+
+#: includes/class-prpf-admin.php:582
+msgid "Day"
+msgstr "Ngày"
+
+#: includes/class-prpf-admin.php:587
+msgid "Merchant Center fetches the file on its own schedule; daily is enough for most stores."
+msgstr "Merchant Center tìm nạp tệp theo lịch riêng; với hầu hết cửa hàng, cập nhật hằng ngày là đủ."
+
+#: includes/class-prpf-admin.php:591
+msgid "Out-of-stock products"
+msgstr "Sản phẩm hết hàng"
+
+#: includes/class-prpf-admin.php:592
+msgid "Leave them out of the feed"
+msgstr "Loại khỏi nguồn cấp dữ liệu"
+
+#: includes/class-prpf-admin.php:593
+msgid "Off: they stay in the feed marked \"out of stock\", which Google accepts."
+msgstr "Khi tắt: sản phẩm vẫn ở trong nguồn cấp dữ liệu với trạng thái “hết hàng”, điều mà Google chấp nhận."
+
+#: includes/class-prpf-admin.php:596
+msgid "Excluded categories"
+msgstr "Danh mục bị loại trừ"
+
+#: includes/class-prpf-admin.php:597
+msgid "No product categories yet."
+msgstr "Chưa có danh mục sản phẩm nào."
+
+#: includes/class-prpf-admin.php:598
+msgid "Products in these categories are left out. Hold Ctrl or Cmd to choose more than one."
+msgstr "Sản phẩm trong các danh mục này sẽ bị loại. Giữ Ctrl hoặc Cmd để chọn nhiều mục."
+
+#: includes/class-prpf-admin.php:603
+msgid "Condition"
+msgstr "Tình trạng"
+
+#: includes/class-prpf-admin.php:607
+msgid "New"
+msgstr "Mới"
+
+#: includes/class-prpf-admin.php:608
+msgid "Refurbished"
+msgstr "Tân trang"
+
+#: includes/class-prpf-admin.php:609
+msgid "Used"
+msgstr "Đã qua sử dụng"
+
+#: includes/class-prpf-admin.php:618
+msgid "Brand attribute"
+msgstr "Thuộc tính thương hiệu"
+
+#: includes/class-prpf-admin.php:619
+msgid "None"
+msgstr "Không có"
+
+#: includes/class-prpf-admin.php:620
+msgid "Used when the product has no WooCommerce Brands term."
+msgstr "Được dùng khi sản phẩm không có Thương hiệu WooCommerce."
+
+#: includes/class-prpf-admin.php:624
+msgid "Store-wide brand"
+msgstr "Thương hiệu chung cho cả cửa hàng"
+
+#: includes/class-prpf-admin.php:626
+msgid "Last fallback, for stores that sell their own brand."
+msgstr "Phương án dự phòng cuối cùng, dành cho cửa hàng bán thương hiệu riêng."
+
+#: includes/class-prpf-admin.php:630
+msgid "Colour attribute"
+msgstr "Thuộc tính màu sắc"
+
+#: includes/class-prpf-admin.php:632
+msgid "Automatic looks for attributes named color, colour or renk."
+msgstr "Chế độ Tự động sẽ tìm các thuộc tính có tên color, colour hoặc renk."
+
+#: includes/class-prpf-admin.php:636
+msgid "Size attribute"
+msgstr "Thuộc tính kích thước"
+
+#: includes/class-prpf-admin.php:638
+msgid "Automatic looks for attributes named size, beden or boyut."
+msgstr "Chế độ Tự động sẽ tìm các thuộc tính có tên size, beden hoặc boyut."
+
+#: includes/class-prpf-admin.php:643
+msgid "Email on failure"
+msgstr "Gửi email khi có lỗi"
+
+#: includes/class-prpf-admin.php:644
+msgid "Email the site administrator when an update fails"
+msgstr "Gửi email cho quản trị viên trang web khi cập nhật không thành công"
+
+#: includes/class-prpf-admin.php:645
+msgid "One email per problem, not one per attempt."
+msgstr "Mỗi sự cố chỉ gửi một email, không phải mỗi lần thử."
+
+#: includes/class-prpf-admin.php:648
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+#: includes/class-prpf-admin.php:649
+msgid "Delete settings and feed files when the plugin is deleted"
+msgstr "Xóa cài đặt và tệp nguồn cấp dữ liệu khi xóa plugin"
+
+#: includes/class-prpf-admin.php:650
+msgid "Off by default. Deactivating never deletes anything."
+msgstr "Mặc định là tắt. Ngừng kích hoạt plugin không bao giờ xóa bất cứ thứ gì."
+
+#: includes/class-prpf-admin.php:655
+msgid "Save changes"
+msgstr "Lưu thay đổi"
+
+#: includes/class-prpf-admin.php:662
+msgid "What goes into the feed and how often it is rebuilt."
+msgstr "Những gì được đưa vào nguồn cấp dữ liệu và tần suất tạo lại."
+
+#: includes/class-prpf-admin.php:663
+msgid "Product data"
+msgstr "Dữ liệu sản phẩm"
+
+#: includes/class-prpf-admin.php:663
+msgid "Fields shopping channels use to match and show your products."
+msgstr "Các trường mà các kênh mua sắm dùng để so khớp và hiển thị sản phẩm của bạn."
+
+#: includes/class-prpf-admin.php:664
+msgid "Notifications and data"
+msgstr "Thông báo và dữ liệu"
+
+#: includes/class-prpf-admin.php:692
+msgid "OK"
+msgstr "OK"
+
+#: includes/class-prpf-admin.php:701
+msgid "Too old"
+msgstr "Quá cũ"
+
+#: includes/class-prpf-admin.php:714
+msgid "Feed folder"
+msgstr "Thư mục nguồn cấp dữ liệu"
+
+#: includes/class-prpf-admin.php:715
+msgid "writable"
+msgstr "có thể ghi"
+
+#: includes/class-prpf-admin.php:715
+msgid "not writable"
+msgstr "không thể ghi"
+
+#: includes/class-prpf-admin.php:716
+msgid "Fix folder permissions in wp-content/uploads"
+msgstr "Hãy sửa quyền thư mục trong wp-content/uploads"
+
+#: includes/class-prpf-admin.php:719
+msgid "Background jobs"
+msgstr "Tác vụ nền"
+
+#: includes/class-prpf-admin.php:720
+msgid "missing"
+msgstr "không có"
+
+#: includes/class-prpf-admin.php:721
+msgid "Update WooCommerce"
+msgstr "Hãy cập nhật WooCommerce"
+
+#: includes/class-prpf-admin.php:725
+msgid "enabled"
+msgstr "đã bật"
+
+#: includes/class-prpf-admin.php:725
+msgid "disabled"
+msgstr "đã tắt"
+
+#: includes/class-prpf-admin.php:726
+msgid "OK if a server cron calls wp-cron.php"
+msgstr "Không sao nếu cron của máy chủ gọi wp-cron.php"
+
+#: includes/class-prpf-admin.php:732
+msgid "All checks passed"
+msgstr "Tất cả các mục kiểm tra đều đạt"
+
+#. translators: %d: number of checks that need attention.
+#: includes/class-prpf-admin.php:736
+#, php-format
+msgid "%d check needs attention"
+msgid_plural "%d checks need attention"
+msgstr[0] "%d mục kiểm tra cần chú ý"
+
+#: includes/class-prpf-admin.php:745
+msgid "Compatibility"
+msgstr "Khả năng tương thích"
+
+#: includes/class-prpf-admin.php:746
+msgid "What this store runs and whether the feed can be built."
+msgstr "Cửa hàng này đang chạy những gì và có thể tạo nguồn cấp dữ liệu hay không."
+
+#: includes/class-prpf-admin.php:750
+msgid "Check"
+msgstr "Mục kiểm tra"
+
+#: includes/class-prpf-admin.php:751
+msgid "This store"
+msgstr "Cửa hàng này"
+
+#: includes/class-prpf-admin.php:752
+msgid "Result"
+msgstr "Kết quả"
+
+#: includes/class-prpf-admin.php:765
+msgid "System report"
+msgstr "Báo cáo hệ thống"
+
+#: includes/class-prpf-admin.php:766
+msgid "Paste this into your support request. Nothing is sent automatically."
+msgstr "Hãy dán nội dung này vào yêu cầu hỗ trợ của bạn. Không có gì được gửi tự động."
+
+#: includes/class-prpf-admin.php:769
+msgid "Copy report"
+msgstr "Sao chép báo cáo"
+
+#: includes/class-prpf-requirements.php:56
+msgid "Prevel Product Feed for WooCommerce is paused until these are fixed:"
+msgstr "Prevel Product Feed for WooCommerce đang tạm dừng cho đến khi các vấn đề sau được khắc phục:"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: includes/class-prpf-requirements.php:77
+#, php-format
+msgid "PHP %1$s or newer is required. This site runs PHP %2$s."
+msgstr "Cần PHP %1$s trở lên. Trang web này đang chạy PHP %2$s."
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: includes/class-prpf-requirements.php:80
+#, php-format
+msgid "WordPress %1$s or newer is required. This site runs WordPress %2$s."
+msgstr "Cần WordPress %1$s trở lên. Trang web này đang chạy WordPress %2$s."
+
+#. translators: 1: required WooCommerce version, 2: current WooCommerce version.
+#: includes/class-prpf-requirements.php:83
+#, php-format
+msgid "WooCommerce %1$s or newer is required. This site runs WooCommerce %2$s."
+msgstr "Cần WooCommerce %1$s trở lên. Trang web này đang chạy WooCommerce %2$s."
+
+#: includes/class-prpf-requirements.php:85
+msgid "WooCommerce must be installed and active."
+msgstr "WooCommerce phải được cài đặt và kích hoạt."
+
+#: includes/feed/class-prpf-generator.php:233
+#: includes/feed/class-prpf-generator.php:568
+msgid "The feed folder in wp-content/uploads is not writable."
+msgstr "Không thể ghi vào thư mục nguồn cấp dữ liệu trong wp-content/uploads."
+
+#: includes/feed/class-prpf-generator.php:242
+#: includes/feed/class-prpf-generator.php:388
+#: includes/feed/class-prpf-generator.php:574
+msgid "Could not write the temporary feed file."
+msgstr "Không thể ghi tệp nguồn cấp dữ liệu tạm thời."
+
+#: includes/feed/class-prpf-generator.php:469
+#: includes/feed/class-prpf-generator.php:477
+msgid "Could not publish the finished feed file."
+msgstr "Không thể xuất bản tệp nguồn cấp dữ liệu đã hoàn tất."
+
+#. translators: %s: site name.
+#: includes/feed/class-prpf-generator.php:523
+#, php-format
+msgid "[%s] Your product feed could not be updated"
+msgstr "[%s] Không thể cập nhật nguồn cấp dữ liệu sản phẩm của bạn"
+
+#. translators: 1: error message, 2: admin page URL.
+#: includes/feed/class-prpf-generator.php:526
+#, php-format
+msgid ""
+"The product feed was not updated. Shopping channels keep reading the last good feed.\n"
+"\n"
+"Reason: %1$s\n"
+"\n"
+"Details: %2$s"
+msgstr ""
+"Nguồn cấp dữ liệu sản phẩm chưa được cập nhật. Các kênh mua sắm vẫn đọc nguồn cấp dữ liệu hợp lệ gần nhất.\n"
+"\n"
+"Lý do: %1$s\n"
+"\n"
+"Chi tiết: %2$s"
+
+#: includes/feed/class-prpf-generator.php:561
+msgid "The temporary feed file kept disappearing while the feed was being built."
+msgstr "Tệp nguồn cấp dữ liệu tạm thời liên tục biến mất trong khi đang tạo nguồn cấp dữ liệu."

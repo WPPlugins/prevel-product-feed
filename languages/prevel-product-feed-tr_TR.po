@@ -1,0 +1,743 @@
+# Copyright (C) 2026 Prevel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Prevel\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Last-Translator: Prevel\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-13 00:00+0300\n"
+"POT-Creation-Date: 2026-12-13T17:55:11+00:00\n"
+"Project-Id-Version: Prevel Product Feed for WooCommerce 1.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-product-feed\n"
+"X-Domain: prevel-product-feed\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: prevel-product-feed.php:3
+msgid "Prevel Product Feed for WooCommerce"
+msgstr "Prevel Product Feed for WooCommerce"
+
+#. Plugin URI of the plugin
+#: prevel-product-feed.php:4
+msgid "https://getprevel.com/plugins/prevel-product-feed/"
+msgstr "https://getprevel.com/plugins/prevel-product-feed/"
+
+#. Description of the plugin
+#: prevel-product-feed.php:5
+msgid "Reliable product feeds for Google Merchant Center, Meta, TikTok, Pinterest and Microsoft (Bing). Built in small batches so large catalogs never take the store down."
+msgstr "Google Merchant Center, Meta, TikTok, Pinterest ve Microsoft (Bing) için güvenilir ürün feed'leri. Küçük parçalar halinde üretilir, böylece büyük kataloglar bile mağazayı çökertmez."
+
+#. Author of the plugin
+#: prevel-product-feed.php:12
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-product-feed.php:13
+msgid "https://getprevel.com/"
+msgstr "https://getprevel.com/"
+
+#: includes/class-prpf-admin.php:73
+msgid "This page has expired. Reload and try again."
+msgstr "Bu sayfanın süresi doldu. Sayfayı yenileyip tekrar deneyin."
+
+#: includes/class-prpf-admin.php:74
+msgid "Back to Product Feed"
+msgstr "Ürün Feed'ine dön"
+
+#: includes/class-prpf-admin.php:75
+msgid "This page has expired"
+msgstr "Bu sayfanın süresi doldu"
+
+#: includes/class-prpf-admin.php:87
+#: includes/class-prpf-admin.php:228
+msgid "Prevel Product Feed"
+msgstr "Prevel Product Feed"
+
+#: includes/class-prpf-admin.php:88
+msgid "Product Feed"
+msgstr "Ürün Feed'i"
+
+#: includes/class-prpf-admin.php:128
+#: includes/class-prpf-admin.php:206
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-prpf-admin.php:161
+#: includes/class-prpf-admin.php:218
+msgid "You are not allowed to do this."
+msgstr "Bu işlemi yapma yetkiniz yok."
+
+#: includes/class-prpf-admin.php:205
+#: includes/class-prpf-admin.php:662
+msgid "Feed"
+msgstr "Feed"
+
+#: includes/class-prpf-admin.php:207
+msgid "Status"
+msgstr "Durum"
+
+#: includes/class-prpf-admin.php:230
+msgid "Help"
+msgstr "Yardım"
+
+#: includes/class-prpf-admin.php:231
+msgid "Documentation"
+msgstr "Belgeler"
+
+#: includes/class-prpf-admin.php:232
+msgid "Support"
+msgstr "Destek"
+
+#: includes/class-prpf-admin.php:235
+msgid "Sections"
+msgstr "Bölümler"
+
+#: includes/class-prpf-admin.php:248
+msgid "Part of the plugin was switched off after an error. Your store kept working. Details are in WooCommerce > Status > Logs (source: prevel-product-feed)."
+msgstr "Bir hata nedeniyle eklentinin bir bölümü kapatıldı. Mağazanız çalışmaya devam etti. Ayrıntılar WooCommerce > Durum > Günlükler bölümünde (kaynak: prevel-product-feed)."
+
+#: includes/class-prpf-admin.php:252
+msgid "Mark as read"
+msgstr "Okundu olarak işaretle"
+
+#: includes/class-prpf-admin.php:287
+msgid "Generate now"
+msgstr "Şimdi oluştur"
+
+#: includes/class-prpf-admin.php:302
+msgid "Left out: no image"
+msgstr "Dışarıda: görsel yok"
+
+#: includes/class-prpf-admin.php:302
+msgid "Google requires an image. Add a product image."
+msgstr "Google görsel ister. Ürüne bir görsel ekleyin."
+
+#: includes/class-prpf-admin.php:303
+msgid "Left out: no price"
+msgstr "Dışarıda: fiyat yok"
+
+#: includes/class-prpf-admin.php:303
+msgid "Set a regular price above zero."
+msgstr "Sıfırdan büyük bir normal fiyat girin."
+
+#: includes/class-prpf-admin.php:304
+msgid "Left out: hidden in the shop"
+msgstr "Dışarıda: mağazada gizli"
+
+#: includes/class-prpf-admin.php:304
+msgid "Catalog visibility is \"Hidden\". Change it if the product should be advertised."
+msgstr "Katalog görünürlüğü \"Gizli\". Ürünün reklamı yapılacaksa bunu değiştirin."
+
+#: includes/class-prpf-admin.php:305
+msgid "Left out: password protected"
+msgstr "Dışarıda: parola korumalı"
+
+#: includes/class-prpf-admin.php:305
+msgid "Google cannot open password protected pages."
+msgstr "Google parola korumalı sayfaları açamaz."
+
+#: includes/class-prpf-admin.php:306
+msgid "Left out: excluded category"
+msgstr "Dışarıda: hariç tutulan kategori"
+
+#: includes/class-prpf-admin.php:306
+msgid "You excluded this category in Settings."
+msgstr "Bu kategoriyi Ayarlar'da hariç tuttunuz."
+
+#: includes/class-prpf-admin.php:307
+msgid "Left out: out of stock"
+msgstr "Dışarıda: stokta yok"
+
+#: includes/class-prpf-admin.php:307
+msgid "You chose to leave out out-of-stock products in Settings."
+msgstr "Ayarlar'da stokta olmayan ürünleri dışarıda bırakmayı seçtiniz."
+
+#: includes/class-prpf-admin.php:308
+msgid "Left out: no enabled variations"
+msgstr "Dışarıda: etkin varyasyon yok"
+
+#: includes/class-prpf-admin.php:308
+msgid "Enable at least one variation of the variable product."
+msgstr "Değişken ürünün en az bir varyasyonunu etkinleştirin."
+
+#: includes/class-prpf-admin.php:309
+msgid "In feed, no GTIN"
+msgstr "Feed'de, GTIN yok"
+
+#: includes/class-prpf-admin.php:309
+msgid "Products with a GTIN (barcode) usually get more impressions. Fill \"GTIN, UPC, EAN or ISBN\" on the product Inventory tab."
+msgstr "GTIN'i (barkodu) olan ürünler genellikle daha çok gösterim alır. Ürünün Envanter sekmesindeki \"GTIN, UPC, EAN veya ISBN\" alanını doldurun."
+
+#: includes/class-prpf-admin.php:310
+msgid "In feed, no brand"
+msgstr "Feed'de, marka yok"
+
+#: includes/class-prpf-admin.php:310
+msgid "Use WooCommerce Brands, a brand attribute, or set a store-wide brand in Settings."
+msgstr "WooCommerce Markalar'ı ya da bir marka niteliğini kullanın veya Ayarlar'da mağaza geneli bir marka girin."
+
+#: includes/class-prpf-admin.php:311
+msgid "In feed, title used as description"
+msgstr "Feed'de, açıklama yerine başlık"
+
+#: includes/class-prpf-admin.php:311
+msgid "The product has no description. Write one: it helps matching."
+msgstr "Ürünün açıklaması yok. Bir açıklama yazın, eşleşmeye yardımcı olur."
+
+#: includes/class-prpf-admin.php:312
+msgid "Meta feed, no brand or GTIN"
+msgstr "Meta feed'i, marka ve GTIN yok"
+
+#: includes/class-prpf-admin.php:312
+msgid "Meta rejects items that have neither. Add a brand or a GTIN."
+msgstr "Meta ikisi de olmayan öğeleri reddeder. Bir marka ya da GTIN ekleyin."
+
+#: includes/class-prpf-admin.php:313
+msgid "In feed, backorder"
+msgstr "Feed'de, ön sipariş"
+
+#: includes/class-prpf-admin.php:313
+msgid "Google recommends an availability date for backorders. Pinterest and Microsoft show backorders as preorder."
+msgstr "Google, sonradan tedarik edilecek ürünler için bir stoğa giriş tarihi önerir. Pinterest ve Microsoft bu ürünleri ön sipariş olarak gösterir."
+
+#: includes/class-prpf-admin.php:314
+msgid "TikTok feed, no brand"
+msgstr "TikTok feed'i, marka yok"
+
+#: includes/class-prpf-admin.php:314
+msgid "TikTok requires a brand. Use WooCommerce Brands, a brand attribute, or set a store-wide brand in Settings."
+msgstr "TikTok marka ister. WooCommerce Markalar'ı ya da bir marka niteliğini kullanın veya Ayarlar'da mağaza geneli bir marka girin."
+
+#: includes/class-prpf-admin.php:315
+msgid "TikTok feed, image not JPG or PNG"
+msgstr "TikTok feed'i, görsel JPG ya da PNG değil"
+
+#: includes/class-prpf-admin.php:315
+msgid "TikTok reads JPG and PNG images only. Use a JPG or PNG main image for these products."
+msgstr "TikTok yalnız JPG ve PNG görselleri okur. Bu ürünlerde ana görsel olarak JPG ya da PNG kullanın."
+
+#: includes/class-prpf-admin.php:332
+msgid "The feed is already being updated. This page shows its progress."
+msgstr "Feed zaten güncelleniyor. İlerlemesini bu sayfada görebilirsiniz."
+
+#. translators: 1: items written, 2: products read.
+#: includes/class-prpf-admin.php:340
+#, php-format
+msgid "Updating in the background: %1$s items from %2$s products so far. Shopping channels keep reading the previous feed until this run finishes."
+msgstr "Arka planda güncelleniyor: şu ana kadar %2$s üründen %1$s öğe. Bu çalışma bitene kadar alışveriş kanalları önceki feed'i okumaya devam eder."
+
+#. translators: %s: reason.
+#: includes/class-prpf-admin.php:353
+#, php-format
+msgid "The last update failed: %s Shopping channels keep reading the last good feed."
+msgstr "Son güncelleme başarısız oldu: %s Alışveriş kanalları son sağlam feed'i okumaya devam eder."
+
+#: includes/class-prpf-admin.php:361
+msgid "The feed is up to date."
+msgstr "Feed güncel."
+
+#: includes/class-prpf-admin.php:368
+#: includes/class-prpf-admin.php:450
+msgid "Your feeds"
+msgstr "Feed'leriniz"
+
+#: includes/class-prpf-admin.php:370
+msgid "No feed yet"
+msgstr "Henüz feed yok"
+
+#: includes/class-prpf-admin.php:371
+msgid "Create the feed once. After that it updates itself on the schedule you choose in Settings."
+msgstr "Feed'i bir kez oluşturun. Sonrasında Ayarlar'da seçtiğiniz aralıkla kendini günceller."
+
+#. translators: %s: time span.
+#: includes/class-prpf-admin.php:384
+#, php-format
+msgid "in %s"
+msgstr "%s sonra"
+
+#: includes/class-prpf-admin.php:385
+msgid "Not scheduled"
+msgstr "Planlanmadı"
+
+#: includes/class-prpf-admin.php:388
+msgid "Items in feed"
+msgstr "Feed'deki öğeler"
+
+#. translators: %s: number of products.
+#: includes/class-prpf-admin.php:388
+#, php-format
+msgid "from %s products"
+msgstr "%s üründen"
+
+#: includes/class-prpf-admin.php:389
+msgid "Left out"
+msgstr "Dışarıda kalan"
+
+#: includes/class-prpf-admin.php:389
+msgid "see the list below"
+msgstr "aşağıdaki listeye bakın"
+
+#: includes/class-prpf-admin.php:390
+msgid "Last update"
+msgstr "Son güncelleme"
+
+#. translators: %s: time span.
+#: includes/class-prpf-admin.php:390
+#, php-format
+msgid "%s ago"
+msgstr "%s önce"
+
+#. translators: %s: seconds.
+#: includes/class-prpf-admin.php:390
+#, php-format
+msgid "took %s s"
+msgstr "%s sn sürdü"
+
+#: includes/class-prpf-admin.php:391
+msgid "Next update"
+msgstr "Sonraki güncelleme"
+
+#: includes/class-prpf-admin.php:395
+msgid "Last update failed"
+msgstr "Son güncelleme başarısız"
+
+#: includes/class-prpf-admin.php:396
+msgid "Updating"
+msgstr "Güncelleniyor"
+
+#: includes/class-prpf-admin.php:396
+msgid "Up to date"
+msgstr "Güncel"
+
+#: includes/class-prpf-admin.php:400
+#: includes/class-prpf-admin.php:546
+msgid "Google Merchant Center"
+msgstr "Google Merchant Center"
+
+#: includes/class-prpf-admin.php:401
+msgid "In Merchant Center add a product source, choose \"Add products from a file\", paste this URL and set a daily fetch."
+msgstr "Merchant Center'da bir ürün kaynağı ekleyin, \"Dosyadan ürün ekle\" seçeneğini seçin, bu adresi yapıştırın ve günlük getirme ayarlayın."
+
+#: includes/class-prpf-admin.php:404
+msgid "Meta catalog (Facebook and Instagram)"
+msgstr "Meta kataloğu (Facebook ve Instagram)"
+
+#: includes/class-prpf-admin.php:405
+msgid "In Commerce Manager open your catalog, choose Data sources > Data feed > Scheduled feed, paste this URL and set a daily update."
+msgstr "Commerce Manager'da kataloğunuzu açın, Veri kaynakları > Veri feed'i > Planlanmış feed yolunu seçin, bu adresi yapıştırın ve günlük güncelleme ayarlayın."
+
+#: includes/class-prpf-admin.php:408
+#: includes/class-prpf-admin.php:556
+msgid "TikTok catalog"
+msgstr "TikTok kataloğu"
+
+#: includes/class-prpf-admin.php:409
+msgid "In TikTok Ads Manager open Catalogs, add products to your catalog with a data feed, paste this URL and set a daily update."
+msgstr "TikTok Ads Manager'da Kataloglar'ı açın, kataloğunuza veri feed'iyle ürün ekleyin, bu adresi yapıştırın ve günlük güncelleme ayarlayın."
+
+#: includes/class-prpf-admin.php:412
+#: includes/class-prpf-admin.php:561
+msgid "Pinterest catalog"
+msgstr "Pinterest kataloğu"
+
+#: includes/class-prpf-admin.php:413
+msgid "In Pinterest Business Hub open Catalogs, add a data source, paste this URL and keep the daily update."
+msgstr "Pinterest Business Hub'da Kataloglar'ı açın, bir veri kaynağı ekleyin, bu adresi yapıştırın ve günlük güncellemeyi açık bırakın."
+
+#: includes/class-prpf-admin.php:416
+#: includes/class-prpf-admin.php:566
+msgid "Microsoft Merchant Center (Bing)"
+msgstr "Microsoft Merchant Center (Bing)"
+
+#: includes/class-prpf-admin.php:417
+msgid "In Microsoft Merchant Center open your store, create a feed with a scheduled download, paste this URL and set a daily download."
+msgstr "Microsoft Merchant Center'da mağazanızı açın, zamanlanmış indirmeli bir feed oluşturun, bu adresi yapıştırın ve günlük indirme ayarlayın."
+
+#: includes/class-prpf-admin.php:434
+msgid "Copy URL"
+msgstr "Adresi kopyala"
+
+#: includes/class-prpf-admin.php:438
+#: includes/class-prpf-admin.php:773
+msgid "Copied"
+msgstr "Kopyalandı"
+
+#: includes/class-prpf-admin.php:451
+msgid "The addresses stay the same on every update."
+msgstr "Adresler her güncellemede aynı kalır."
+
+#: includes/class-prpf-admin.php:477
+msgid "Feed health"
+msgstr "Feed sağlığı"
+
+#: includes/class-prpf-admin.php:478
+msgid "What was left out of the last feed and what could perform better."
+msgstr "Son feed'de neyin dışarıda kaldığı ve neyin daha iyi sonuç verebileceği."
+
+#: includes/class-prpf-admin.php:479
+msgid "No issues"
+msgstr "Sorun yok"
+
+#: includes/class-prpf-admin.php:481
+msgid "Every published product is in the feed with brand and GTIN."
+msgstr "Yayındaki her ürün markası ve GTIN'iyle feed'de."
+
+#: includes/class-prpf-admin.php:484
+msgid "Issue"
+msgstr "Sorun"
+
+#: includes/class-prpf-admin.php:485
+msgid "Items"
+msgstr "Öğe"
+
+#: includes/class-prpf-admin.php:486
+msgid "What to do"
+msgstr "Ne yapmalı"
+
+#: includes/class-prpf-admin.php:520
+msgid "Automatic"
+msgstr "Otomatik"
+
+#: includes/class-prpf-admin.php:537
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+#: includes/class-prpf-admin.php:547
+msgid "Build the Google feed"
+msgstr "Google feed'ini üret"
+
+#: includes/class-prpf-admin.php:551
+msgid "Meta catalog"
+msgstr "Meta kataloğu"
+
+#: includes/class-prpf-admin.php:552
+msgid "Build the Meta feed (Facebook and Instagram)"
+msgstr "Meta feed'ini üret (Facebook ve Instagram)"
+
+#: includes/class-prpf-admin.php:557
+msgid "Build the TikTok feed"
+msgstr "TikTok feed'ini üret"
+
+#: includes/class-prpf-admin.php:562
+msgid "Build the Pinterest feed"
+msgstr "Pinterest feed'ini üret"
+
+#: includes/class-prpf-admin.php:567
+msgid "Build the Microsoft feed (Bing)"
+msgstr "Microsoft feed'ini üret (Bing)"
+
+#: includes/class-prpf-admin.php:568
+msgid "All feeds are built in the same pass, so each extra feed costs almost nothing."
+msgstr "Tüm feed'ler aynı geçişte üretilir, her ek feed neredeyse hiç ek yük getirmez."
+
+#: includes/class-prpf-admin.php:571
+msgid "Automatic updates"
+msgstr "Otomatik güncelleme"
+
+#: includes/class-prpf-admin.php:572
+msgid "Keep the feed updated"
+msgstr "Feed'i güncel tut"
+
+#: includes/class-prpf-admin.php:573
+msgid "Switch off to stop updates. The last feed stays online."
+msgstr "Güncellemeleri durdurmak için kapatın. Son feed yayında kalır."
+
+#: includes/class-prpf-admin.php:576
+msgid "Update every"
+msgstr "Güncelleme sıklığı"
+
+#: includes/class-prpf-admin.php:580
+msgid "Hour"
+msgstr "Saatte bir"
+
+#: includes/class-prpf-admin.php:581
+msgid "12 hours"
+msgstr "12 saatte bir"
+
+#: includes/class-prpf-admin.php:582
+msgid "Day"
+msgstr "Günde bir"
+
+#: includes/class-prpf-admin.php:587
+msgid "Merchant Center fetches the file on its own schedule; daily is enough for most stores."
+msgstr "Merchant Center dosyayı kendi takvimiyle getirir; çoğu mağaza için günde bir yeterlidir."
+
+#: includes/class-prpf-admin.php:591
+msgid "Out-of-stock products"
+msgstr "Stokta olmayan ürünler"
+
+#: includes/class-prpf-admin.php:592
+msgid "Leave them out of the feed"
+msgstr "Feed'in dışında bırak"
+
+#: includes/class-prpf-admin.php:593
+msgid "Off: they stay in the feed marked \"out of stock\", which Google accepts."
+msgstr "Kapalıyken \"stokta yok\" işaretiyle feed'de kalırlar; Google bunu kabul eder."
+
+#: includes/class-prpf-admin.php:596
+msgid "Excluded categories"
+msgstr "Hariç tutulan kategoriler"
+
+#: includes/class-prpf-admin.php:597
+msgid "No product categories yet."
+msgstr "Henüz ürün kategorisi yok."
+
+#: includes/class-prpf-admin.php:598
+msgid "Products in these categories are left out. Hold Ctrl or Cmd to choose more than one."
+msgstr "Bu kategorilerdeki ürünler dışarıda bırakılır. Birden fazla seçmek için Ctrl ya da Cmd tuşunu basılı tutun."
+
+#: includes/class-prpf-admin.php:603
+msgid "Condition"
+msgstr "Durum"
+
+#: includes/class-prpf-admin.php:607
+msgid "New"
+msgstr "Yeni"
+
+#: includes/class-prpf-admin.php:608
+msgid "Refurbished"
+msgstr "Yenilenmiş"
+
+#: includes/class-prpf-admin.php:609
+msgid "Used"
+msgstr "İkinci el"
+
+#: includes/class-prpf-admin.php:618
+msgid "Brand attribute"
+msgstr "Marka niteliği"
+
+#: includes/class-prpf-admin.php:619
+msgid "None"
+msgstr "Yok"
+
+#: includes/class-prpf-admin.php:620
+msgid "Used when the product has no WooCommerce Brands term."
+msgstr "Ürünün WooCommerce Markalar kaydı yoksa kullanılır."
+
+#: includes/class-prpf-admin.php:624
+msgid "Store-wide brand"
+msgstr "Mağaza geneli marka"
+
+#: includes/class-prpf-admin.php:626
+msgid "Last fallback, for stores that sell their own brand."
+msgstr "Son seçenek; kendi markasını satan mağazalar için."
+
+#: includes/class-prpf-admin.php:630
+msgid "Colour attribute"
+msgstr "Renk niteliği"
+
+#: includes/class-prpf-admin.php:632
+msgid "Automatic looks for attributes named color, colour or renk."
+msgstr "Otomatik seçenek color, colour ya da renk adlı nitelikleri arar."
+
+#: includes/class-prpf-admin.php:636
+msgid "Size attribute"
+msgstr "Beden niteliği"
+
+#: includes/class-prpf-admin.php:638
+msgid "Automatic looks for attributes named size, beden or boyut."
+msgstr "Otomatik seçenek size, beden ya da boyut adlı nitelikleri arar."
+
+#: includes/class-prpf-admin.php:643
+msgid "Email on failure"
+msgstr "Hata e-postası"
+
+#: includes/class-prpf-admin.php:644
+msgid "Email the site administrator when an update fails"
+msgstr "Güncelleme başarısız olursa site yöneticisine e-posta gönder"
+
+#: includes/class-prpf-admin.php:645
+msgid "One email per problem, not one per attempt."
+msgstr "Her deneme için değil, her sorun için bir e-posta."
+
+#: includes/class-prpf-admin.php:648
+msgid "Uninstall"
+msgstr "Kaldırma"
+
+#: includes/class-prpf-admin.php:649
+msgid "Delete settings and feed files when the plugin is deleted"
+msgstr "Eklenti silinince ayarları ve feed dosyalarını da sil"
+
+#: includes/class-prpf-admin.php:650
+msgid "Off by default. Deactivating never deletes anything."
+msgstr "Varsayılan olarak kapalı. Devre dışı bırakmak hiçbir şeyi silmez."
+
+#: includes/class-prpf-admin.php:655
+msgid "Save changes"
+msgstr "Değişiklikleri kaydet"
+
+#: includes/class-prpf-admin.php:662
+msgid "What goes into the feed and how often it is rebuilt."
+msgstr "Feed'e neyin gireceği ve ne sıklıkla yeniden üretileceği."
+
+#: includes/class-prpf-admin.php:663
+msgid "Product data"
+msgstr "Ürün verisi"
+
+#: includes/class-prpf-admin.php:663
+msgid "Fields shopping channels use to match and show your products."
+msgstr "Alışveriş kanallarının ürünlerinizi eşleştirmek ve göstermek için kullandığı alanlar."
+
+#: includes/class-prpf-admin.php:664
+msgid "Notifications and data"
+msgstr "Bildirimler ve veri"
+
+#: includes/class-prpf-admin.php:692
+msgid "OK"
+msgstr "Tamam"
+
+#: includes/class-prpf-admin.php:701
+msgid "Too old"
+msgstr "Çok eski"
+
+#: includes/class-prpf-admin.php:714
+msgid "Feed folder"
+msgstr "Feed klasörü"
+
+#: includes/class-prpf-admin.php:715
+msgid "writable"
+msgstr "yazılabilir"
+
+#: includes/class-prpf-admin.php:715
+msgid "not writable"
+msgstr "yazılamıyor"
+
+#: includes/class-prpf-admin.php:716
+msgid "Fix folder permissions in wp-content/uploads"
+msgstr "wp-content/uploads klasör izinlerini düzeltin"
+
+#: includes/class-prpf-admin.php:719
+msgid "Background jobs"
+msgstr "Arka plan işleri"
+
+#: includes/class-prpf-admin.php:720
+msgid "missing"
+msgstr "yok"
+
+#: includes/class-prpf-admin.php:721
+msgid "Update WooCommerce"
+msgstr "WooCommerce'i güncelleyin"
+
+#: includes/class-prpf-admin.php:725
+msgid "enabled"
+msgstr "açık"
+
+#: includes/class-prpf-admin.php:725
+msgid "disabled"
+msgstr "kapalı"
+
+#: includes/class-prpf-admin.php:726
+msgid "OK if a server cron calls wp-cron.php"
+msgstr "Sunucu cron'u wp-cron.php'yi çağırıyorsa sorun yok"
+
+#: includes/class-prpf-admin.php:732
+msgid "All checks passed"
+msgstr "Tüm kontroller geçti"
+
+#. translators: %d: number of checks that need attention.
+#: includes/class-prpf-admin.php:736
+#, php-format
+msgid "%d check needs attention"
+msgid_plural "%d checks need attention"
+msgstr[0] "%d kontrol ilgi bekliyor"
+msgstr[1] "%d kontrol ilgi bekliyor"
+
+#: includes/class-prpf-admin.php:745
+msgid "Compatibility"
+msgstr "Uyumluluk"
+
+#: includes/class-prpf-admin.php:746
+msgid "What this store runs and whether the feed can be built."
+msgstr "Bu mağazanın neyle çalıştığı ve feed'in üretilip üretilemeyeceği."
+
+#: includes/class-prpf-admin.php:750
+msgid "Check"
+msgstr "Kontrol"
+
+#: includes/class-prpf-admin.php:751
+msgid "This store"
+msgstr "Bu mağaza"
+
+#: includes/class-prpf-admin.php:752
+msgid "Result"
+msgstr "Sonuç"
+
+#: includes/class-prpf-admin.php:765
+msgid "System report"
+msgstr "Sistem raporu"
+
+#: includes/class-prpf-admin.php:766
+msgid "Paste this into your support request. Nothing is sent automatically."
+msgstr "Bunu destek talebinize yapıştırın. Hiçbir şey kendiliğinden gönderilmez."
+
+#: includes/class-prpf-admin.php:769
+msgid "Copy report"
+msgstr "Raporu kopyala"
+
+#: includes/class-prpf-requirements.php:56
+msgid "Prevel Product Feed for WooCommerce is paused until these are fixed:"
+msgstr "Prevel Product Feed for WooCommerce şunlar düzelene kadar duraklatıldı:"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: includes/class-prpf-requirements.php:77
+#, php-format
+msgid "PHP %1$s or newer is required. This site runs PHP %2$s."
+msgstr "PHP %1$s ya da daha yenisi gerekir. Bu site PHP %2$s ile çalışıyor."
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: includes/class-prpf-requirements.php:80
+#, php-format
+msgid "WordPress %1$s or newer is required. This site runs WordPress %2$s."
+msgstr "WordPress %1$s ya da daha yenisi gerekir. Bu site WordPress %2$s ile çalışıyor."
+
+#. translators: 1: required WooCommerce version, 2: current WooCommerce version.
+#: includes/class-prpf-requirements.php:83
+#, php-format
+msgid "WooCommerce %1$s or newer is required. This site runs WooCommerce %2$s."
+msgstr "WooCommerce %1$s ya da daha yenisi gerekir. Bu site WooCommerce %2$s ile çalışıyor."
+
+#: includes/class-prpf-requirements.php:85
+msgid "WooCommerce must be installed and active."
+msgstr "WooCommerce kurulu ve etkin olmalı."
+
+#: includes/feed/class-prpf-generator.php:233
+#: includes/feed/class-prpf-generator.php:568
+msgid "The feed folder in wp-content/uploads is not writable."
+msgstr "wp-content/uploads içindeki feed klasörüne yazılamıyor."
+
+#: includes/feed/class-prpf-generator.php:242
+#: includes/feed/class-prpf-generator.php:388
+#: includes/feed/class-prpf-generator.php:574
+msgid "Could not write the temporary feed file."
+msgstr "Geçici feed dosyası yazılamadı."
+
+#: includes/feed/class-prpf-generator.php:469
+#: includes/feed/class-prpf-generator.php:477
+msgid "Could not publish the finished feed file."
+msgstr "Tamamlanan feed dosyası yayına alınamadı."
+
+#. translators: %s: site name.
+#: includes/feed/class-prpf-generator.php:523
+#, php-format
+msgid "[%s] Your product feed could not be updated"
+msgstr "[%s] Ürün feed'iniz güncellenemedi"
+
+#. translators: 1: error message, 2: admin page URL.
+#: includes/feed/class-prpf-generator.php:526
+#, php-format
+msgid ""
+"The product feed was not updated. Shopping channels keep reading the last good feed.\n"
+"\n"
+"Reason: %1$s\n"
+"\n"
+"Details: %2$s"
+msgstr "Ürün feed'i güncellenmedi. Alışveriş kanalları son sağlam feed'i okumaya devam ediyor.\n\nNeden: %1$s\n\nAyrıntılar: %2$s"
+
+#: includes/feed/class-prpf-generator.php:561
+msgid "The temporary feed file kept disappearing while the feed was being built."
+msgstr "Feed üretilirken geçici feed dosyası defalarca kayboldu."
